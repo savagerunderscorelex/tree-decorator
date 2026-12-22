@@ -1,0 +1,70 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: aliceblue;
+    text-align: center;
+    min-height: 100vh;
+}
+
+p, button {
+    font-family: "Curly";
+    font-size: 2em;
+    font-weight: bold;
+}
+
+h1 {
+    font-family: "Mercy Christole";
+    letter-spacing: 5px;
+}
+
+/* Fonts */
+
+@font-face {
+    font-family: "Curly";
+    src: url("fonts/Curly.ttf");
+}
+
+@font-face {
+    font-family: "Mercy Christole";
+    src: url("fonts/Mercy\ Christole.ttf");
+}
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+ 
+#treeImage {
+    display: block;
+    width: 300px;
+    max-width: 80vw;
+    height: auto;
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+}
+
+.outline {
+    background: transparent;
+    color: inherit;
+    padding: 6px;
+
+}
+
+/* Gift Styling */
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+ 
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#tree.placing .gift {
+    pointer-events: none;
+}
