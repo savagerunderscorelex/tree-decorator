@@ -20,7 +20,7 @@ body {
 
 p, button, label {
     font-family: "Jambo";
-    font-size: 2em;
+    font-size: 1.5em;
     
 }
 
@@ -36,6 +36,7 @@ h1, h2{
 
 textarea {
     margin-bottom: 5%;
+    resize: none;
 }
 
 input, textarea {
@@ -127,6 +128,8 @@ button {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
+    width: 100%;
+    justify-content: center;
 }
 
 #picker input {
@@ -147,4 +150,8 @@ button {
 #picker input:checked + img {
     border-color:  rgb(27, 27, 62);
     background: rgb(196, 196, 229);
+}
+
+#note {
+    font-size: 1em;
 }
