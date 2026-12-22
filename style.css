@@ -3,33 +3,73 @@
 }
 
 body {
-    background-color: aliceblue;
+    background-color: lightblue;
+    background-image: radial-gradient(circle, white 2px, transparent 3px), radial-gradient(circle, white 1px, transparent 2px);
+    background-size: 90px 90px, 50px 50px;
+    animation: snow 12s linear infinite;
     text-align: center;
     min-height: 100vh;
+    overflow-y: hidden;
 }
 
-p, button {
-    font-family: "Curly";
+@keyframes snow {
+    to {
+        background-position: 0 90px, 25px 85px;
+    }
+}
+
+p, button, label {
+    font-family: "Jambo";
     font-size: 2em;
-    font-weight: bold;
+    
 }
 
-h1 {
+p {
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2{
     font-family: "Mercy Christole";
     letter-spacing: 5px;
+}
+
+textarea {
+    margin-bottom: 5%;
+}
+
+input, textarea {
+    font-family: "Matcha Salt";
+    font-size: 1.2em;
+}
+
+input:focus, 
+textarea:focus {
+    border: 2px solid #3e52c3;
+}
+button {
+    padding: 5px;
+    margin: 5px 0;
 }
 
 /* Fonts */
 
 @font-face {
-    font-family: "Curly";
-    src: url("fonts/Curly.ttf");
+    font-family: "Jambo";
+    src: url("fonts/DK\ Jambo.otf");
 }
 
 @font-face {
     font-family: "Mercy Christole";
     src: url("fonts/Mercy\ Christole.ttf");
 }
+
+@font-face {
+    font-family: "Matcha Salt";
+    src: url("fonts/Matcha\ Salt.otf");
+}
+
+/* Tree Styling */
 #tree {
     position: relative;
     width: fit-content;
@@ -47,10 +87,12 @@ h1 {
     outline: 3px dashed gold;
 }
 
+/* Button Styling */
+
 .outline {
-    background: transparent;
     color: inherit;
-    padding: 6px;
+    background-color: rgb(196, 196, 229);
+    border: 2px solid rgb(27, 27, 62);
 
 }
 
@@ -67,4 +109,42 @@ h1 {
  
 #tree.placing .gift {
     pointer-events: none;
+}
+
+/* Adding an Ornament form styling */
+#form {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+#writeBox {
+    border-radius: 20px;
+}
+
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color:  rgb(27, 27, 62);
+    background: rgb(196, 196, 229);
 }

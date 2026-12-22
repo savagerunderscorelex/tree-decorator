@@ -126,6 +126,6 @@ function showGift(gift) {
     tree.appendChild(image);
  
     giftCount = giftCount + 1;
-    count.textContent = "gifts: " + giftCount;
+    count.textContent = "Ornaments: " + giftCount;
 }
 
